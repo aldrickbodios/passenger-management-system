@@ -42,3 +42,21 @@ public class SimulatorController {
         this.timetableList = new ArrayList<>();
         seedSampleData();
     }
+private void seedSampleData() {
+        //Euclidean heuristic...
+        Stop s1 = new Stop("STP-01", "IT Park Terminal", 2.0, 6.0);
+        Stop s2 = new Stop("STP-02", "Ayala Center Cebu", 1.5, 4.0);
+        Stop s3 = new Stop("STP-03", "Fuente Osmena Circle", 0.5, 2.5);
+        Stop s4 = new Stop("STP-04", "Colon Downtown Hub", 1.0, 1.0);
+        Stop s5 = new Stop("STP-05", "SM City Cebu", 3.5, 3.0);
+        Stop s6 = new Stop("STP-06", "Mactan Airport Terminal", 8.5, 4.5);
+
+        graph.addStop(s1);
+        graph.addStop(s2);
+        graph.addStop(s3);
+        graph.addStop(s4);
+        graph.addStop(s5);
+
+
+
+
