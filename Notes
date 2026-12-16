@@ -1,0 +1,11 @@
+Main part: SimulatorController
+
+When changes use these
+
+compile all files:
+
+javac -d bin algorithms/*.java benchmark/*.java model/*.java structures/*.java test/*.java ui/*.java
+
+run main:
+
+java -cp bin ui.ConsoleUI
